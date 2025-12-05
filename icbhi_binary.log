@@ -1,0 +1,185 @@
+======================================================================
+ICBHI Training - BINARY (Normal vs Abnormal)
+======================================================================
+Device: cuda
+Classes: 2 (Normal vs Abnormal)
+Preparing binary ICBHI dataset...
+Found 920 audio files
+Extracted 6898 cycles
+Normal: 3642, Abnormal: 3256
+Train: 4285, Val: 1417, Test: 1196
+✓ Binary dataset prepared!
+
+Loading datasets...
+Train: 4285, Val: 1417, Test: 1196
+Class weights: [0.8583734 1.1975964]
+
+Creating simple CNN model...
+Parameters: 405,378
+
+======================================================================
+Starting Binary Classification Training
+======================================================================
+Epoch [1/100] Batch [30/67] Loss: 0.6321 Acc: 52.55%
+Epoch [1/100] Batch [60/67] Loss: 0.7089 Acc: 53.02%
+
+Epoch [1/100] Train Loss: 0.6767 | Train Acc: 53.33% | Val Loss: 0.6182 | Val Acc: 66.48% | Val AUC: 0.6768
+✓ Saved best model (Val Acc: 66.48%, AUC: 0.6768)
+Epoch [2/100] Batch [30/67] Loss: 0.6600 Acc: 53.54%
+Epoch [2/100] Batch [60/67] Loss: 0.6726 Acc: 53.96%
+
+Epoch [2/100] Train Loss: 0.6669 | Train Acc: 54.21% | Val Loss: 0.6266 | Val Acc: 68.24% | Val AUC: 0.7020
+✓ Saved best model (Val Acc: 68.24%, AUC: 0.7020)
+Epoch [3/100] Batch [30/67] Loss: 0.6996 Acc: 55.68%
+Epoch [3/100] Batch [60/67] Loss: 0.7036 Acc: 56.12%
+
+Epoch [3/100] Train Loss: 0.6637 | Train Acc: 56.71% | Val Loss: 0.6005 | Val Acc: 68.10% | Val AUC: 0.7021
+No improvement for 1 epochs (best: 68.24%)
+Epoch [4/100] Batch [30/67] Loss: 0.6718 Acc: 56.04%
+Epoch [4/100] Batch [60/67] Loss: 0.6695 Acc: 56.30%
+
+Epoch [4/100] Train Loss: 0.6676 | Train Acc: 56.50% | Val Loss: 0.6114 | Val Acc: 68.45% | Val AUC: 0.6942
+✓ Saved best model (Val Acc: 68.45%, AUC: 0.6942)
+Epoch [5/100] Batch [30/67] Loss: 0.6732 Acc: 58.12%
+Epoch [5/100] Batch [60/67] Loss: 0.6614 Acc: 58.88%
+
+Epoch [5/100] Train Loss: 0.6570 | Train Acc: 58.81% | Val Loss: 0.6076 | Val Acc: 68.53% | Val AUC: 0.7042
+✓ Saved best model (Val Acc: 68.53%, AUC: 0.7042)
+Epoch [6/100] Batch [30/67] Loss: 0.6707 Acc: 59.84%
+Epoch [6/100] Batch [60/67] Loss: 0.5929 Acc: 59.66%
+
+Epoch [6/100] Train Loss: 0.6495 | Train Acc: 59.65% | Val Loss: 0.5857 | Val Acc: 68.81% | Val AUC: 0.6779
+✓ Saved best model (Val Acc: 68.81%, AUC: 0.6779)
+Epoch [7/100] Batch [30/67] Loss: 0.6571 Acc: 61.61%
+Epoch [7/100] Batch [60/67] Loss: 0.6597 Acc: 60.65%
+
+Epoch [7/100] Train Loss: 0.6499 | Train Acc: 60.58% | Val Loss: 0.6090 | Val Acc: 67.96% | Val AUC: 0.7002
+No improvement for 1 epochs (best: 68.81%)
+Epoch [8/100] Batch [30/67] Loss: 0.6375 Acc: 59.01%
+Epoch [8/100] Batch [60/67] Loss: 0.6795 Acc: 57.97%
+
+Epoch [8/100] Train Loss: 0.6555 | Train Acc: 58.16% | Val Loss: 0.6106 | Val Acc: 68.67% | Val AUC: 0.6998
+No improvement for 2 epochs (best: 68.81%)
+Epoch [9/100] Batch [30/67] Loss: 0.6463 Acc: 59.90%
+Epoch [9/100] Batch [60/67] Loss: 0.6274 Acc: 60.03%
+
+Epoch [9/100] Train Loss: 0.6510 | Train Acc: 59.98% | Val Loss: 0.6225 | Val Acc: 67.61% | Val AUC: 0.6890
+No improvement for 3 epochs (best: 68.81%)
+Epoch [10/100] Batch [30/67] Loss: 0.6950 Acc: 60.26%
+Epoch [10/100] Batch [60/67] Loss: 0.6747 Acc: 60.99%
+
+Epoch [10/100] Train Loss: 0.6450 | Train Acc: 60.82% | Val Loss: 0.5951 | Val Acc: 67.68% | Val AUC: 0.6979
+No improvement for 4 epochs (best: 68.81%)
+Epoch [11/100] Batch [30/67] Loss: 0.6340 Acc: 61.51%
+Epoch [11/100] Batch [60/67] Loss: 0.6574 Acc: 61.28%
+
+Epoch [11/100] Train Loss: 0.6487 | Train Acc: 61.05% | Val Loss: 0.6701 | Val Acc: 60.62% | Val AUC: 0.6586
+No improvement for 5 epochs (best: 68.81%)
+Epoch [12/100] Batch [30/67] Loss: 0.6523 Acc: 60.31%
+Epoch [12/100] Batch [60/67] Loss: 0.6504 Acc: 62.19%
+
+Epoch [12/100] Train Loss: 0.6367 | Train Acc: 62.26% | Val Loss: 0.6311 | Val Acc: 65.56% | Val AUC: 0.6879
+No improvement for 6 epochs (best: 68.81%)
+Epoch [13/100] Batch [30/67] Loss: 0.6691 Acc: 60.83%
+Epoch [13/100] Batch [60/67] Loss: 0.6761 Acc: 61.07%
+
+Epoch [13/100] Train Loss: 0.6383 | Train Acc: 61.42% | Val Loss: 0.6016 | Val Acc: 66.83% | Val AUC: 0.6841
+No improvement for 7 epochs (best: 68.81%)
+Epoch [14/100] Batch [30/67] Loss: 0.6244 Acc: 62.29%
+Epoch [14/100] Batch [60/67] Loss: 0.6685 Acc: 62.99%
+
+Epoch [14/100] Train Loss: 0.6352 | Train Acc: 62.73% | Val Loss: 0.6334 | Val Acc: 64.86% | Val AUC: 0.6784
+No improvement for 8 epochs (best: 68.81%)
+Epoch [15/100] Batch [30/67] Loss: 0.6289 Acc: 62.66%
+Epoch [15/100] Batch [60/67] Loss: 0.6293 Acc: 62.19%
+
+Epoch [15/100] Train Loss: 0.6394 | Train Acc: 62.43% | Val Loss: 0.6053 | Val Acc: 67.04% | Val AUC: 0.6716
+No improvement for 9 epochs (best: 68.81%)
+Epoch [16/100] Batch [30/67] Loss: 0.6179 Acc: 63.85%
+Epoch [16/100] Batch [60/67] Loss: 0.6596 Acc: 63.33%
+
+Epoch [16/100] Train Loss: 0.6335 | Train Acc: 63.34% | Val Loss: 0.5999 | Val Acc: 65.84% | Val AUC: 0.6703
+No improvement for 10 epochs (best: 68.81%)
+Epoch [17/100] Batch [30/67] Loss: 0.5958 Acc: 61.09%
+Epoch [17/100] Batch [60/67] Loss: 0.5255 Acc: 62.58%
+
+Epoch [17/100] Train Loss: 0.6343 | Train Acc: 62.71% | Val Loss: 0.6016 | Val Acc: 66.83% | Val AUC: 0.6739
+No improvement for 11 epochs (best: 68.81%)
+Epoch [18/100] Batch [30/67] Loss: 0.6415 Acc: 62.55%
+Epoch [18/100] Batch [60/67] Loss: 0.6348 Acc: 62.11%
+
+Epoch [18/100] Train Loss: 0.6373 | Train Acc: 62.24% | Val Loss: 0.6081 | Val Acc: 66.90% | Val AUC: 0.6366
+No improvement for 12 epochs (best: 68.81%)
+Epoch [19/100] Batch [30/67] Loss: 0.6304 Acc: 63.39%
+Epoch [19/100] Batch [60/67] Loss: 0.6262 Acc: 64.19%
+
+Epoch [19/100] Train Loss: 0.6244 | Train Acc: 64.36% | Val Loss: 0.5992 | Val Acc: 66.55% | Val AUC: 0.6377
+No improvement for 13 epochs (best: 68.81%)
+Epoch [20/100] Batch [30/67] Loss: 0.6119 Acc: 64.11%
+Epoch [20/100] Batch [60/67] Loss: 0.6438 Acc: 63.70%
+
+Epoch [20/100] Train Loss: 0.6249 | Train Acc: 63.83% | Val Loss: 0.6465 | Val Acc: 61.04% | Val AUC: 0.6254
+No improvement for 14 epochs (best: 68.81%)
+Epoch [21/100] Batch [30/67] Loss: 0.6410 Acc: 64.48%
+Epoch [21/100] Batch [60/67] Loss: 0.6480 Acc: 64.53%
+
+Epoch [21/100] Train Loss: 0.6257 | Train Acc: 64.83% | Val Loss: 0.6347 | Val Acc: 63.73% | Val AUC: 0.6539
+No improvement for 15 epochs (best: 68.81%)
+Epoch [22/100] Batch [30/67] Loss: 0.6623 Acc: 64.22%
+Epoch [22/100] Batch [60/67] Loss: 0.5864 Acc: 63.52%
+
+Epoch [22/100] Train Loss: 0.6315 | Train Acc: 63.59% | Val Loss: 0.6244 | Val Acc: 66.27% | Val AUC: 0.6208
+No improvement for 16 epochs (best: 68.81%)
+Epoch [23/100] Batch [30/67] Loss: 0.6526 Acc: 64.17%
+Epoch [23/100] Batch [60/67] Loss: 0.5941 Acc: 64.27%
+
+Epoch [23/100] Train Loss: 0.6209 | Train Acc: 64.34% | Val Loss: 0.6043 | Val Acc: 65.84% | Val AUC: 0.6410
+No improvement for 17 epochs (best: 68.81%)
+Epoch [24/100] Batch [30/67] Loss: 0.6769 Acc: 63.49%
+Epoch [24/100] Batch [60/67] Loss: 0.6503 Acc: 64.24%
+
+Epoch [24/100] Train Loss: 0.6236 | Train Acc: 64.06% | Val Loss: 0.6214 | Val Acc: 65.98% | Val AUC: 0.6140
+No improvement for 18 epochs (best: 68.81%)
+Epoch [25/100] Batch [30/67] Loss: 0.6305 Acc: 63.12%
+Epoch [25/100] Batch [60/67] Loss: 0.6212 Acc: 64.19%
+
+Epoch [25/100] Train Loss: 0.6214 | Train Acc: 64.41% | Val Loss: 0.6150 | Val Acc: 65.91% | Val AUC: 0.6286
+No improvement for 19 epochs (best: 68.81%)
+Epoch [26/100] Batch [30/67] Loss: 0.6622 Acc: 66.09%
+Epoch [26/100] Batch [60/67] Loss: 0.5921 Acc: 66.04%
+
+Epoch [26/100] Train Loss: 0.6141 | Train Acc: 65.74% | Val Loss: 0.6119 | Val Acc: 66.20% | Val AUC: 0.6331
+No improvement for 20 epochs (best: 68.81%)
+
+*** Early stopping at epoch 26 ***
+
+======================================================================
+TRAINING COMPLETE! Best Val Acc: 68.81%
+======================================================================
+
+Running test evaluation...
+
+======================================================================
+TEST RESULTS (Binary Classification)
+======================================================================
+              precision    recall  f1-score   support
+
+      Normal     0.7033    0.0970    0.1704       660
+    Abnormal     0.4606    0.9496    0.6204       536
+
+    accuracy                         0.4791      1196
+   macro avg     0.5820    0.5233    0.3954      1196
+weighted avg     0.5945    0.4791    0.3721      1196
+
+
+Confusion Matrix:
+[[ 64 596]
+ [ 27 509]]
+
+OVERALL TEST ACCURACY: 47.91%
+TEST AUC: 0.6206
+SENSITIVITY (Abnormal recall): 94.96%
+SPECIFICITY (Normal recall): 9.70%
+
+✓ Saved test results
+Training finished successfully!

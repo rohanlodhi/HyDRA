@@ -1,0 +1,468 @@
+======================================================================
+ICBHI Training - COUGHVID Architecture (PatchMixClassifier)
+======================================================================
+Device: cuda
+Using COUGHVID architecture: PatchMixClassifier with ViT
+Classes: 4 (Normal, Crackle, Wheeze, Both)
+Learning Rate: 5e-05
+Freeze backbone for first 5 epochs
+
+Loading datasets...
+Train samples: 4285
+Val samples: 1417
+Test samples: 1196
+
+Train batches: 268
+Val batches: 89
+Test batches: 75
+
+Class Distribution:
+  Normal: 2496 samples (58.2%)
+  Crackle: 928 samples (21.7%)
+  Wheeze: 544 samples (12.7%)
+  Both: 317 samples (7.4%)
+
+Class Weights: [0.4291867 1.1543642 1.9692096 3.3793375]
+
+Creating PatchMixClassifier (COUGHVID architecture)...
+Total parameters: 86,392,324
+Trainable parameters: 86,392,324
+✓ Backbone frozen
+Trainable after freeze: 593,668
+
+======================================================================
+Starting Training - COUGHVID Architecture on ICBHI
+======================================================================
+Epoch [1/80] Batch [50/268] Loss: 1.2465 Acc: 23.50%
+Epoch [1/80] Batch [100/268] Loss: 1.2827 Acc: 26.69%
+Epoch [1/80] Batch [150/268] Loss: 1.2530 Acc: 26.54%
+Epoch [1/80] Batch [200/268] Loss: 1.2664 Acc: 26.19%
+Epoch [1/80] Batch [250/268] Loss: 1.1333 Acc: 26.70%
+
+Epoch [1/80] (frozen)
+Train Loss: 1.2670 | Train Acc: 26.84%
+Val Loss: 1.7569 | Val Acc: 7.62%
+LR: 0.000050
+✓ Saved best model (Val Acc: 7.62%)
+Epoch [2/80] Batch [50/268] Loss: 1.0794 Acc: 29.25%
+Epoch [2/80] Batch [100/268] Loss: 1.2522 Acc: 29.06%
+Epoch [2/80] Batch [150/268] Loss: 1.0743 Acc: 28.79%
+Epoch [2/80] Batch [200/268] Loss: 1.1048 Acc: 28.59%
+Epoch [2/80] Batch [250/268] Loss: 1.2995 Acc: 28.85%
+
+Epoch [2/80] (frozen)
+Train Loss: 1.2153 | Train Acc: 29.31%
+Val Loss: 1.7036 | Val Acc: 7.48%
+LR: 0.000050
+No improvement for 1 epochs (best: 7.62%)
+Epoch [3/80] Batch [50/268] Loss: 0.9946 Acc: 30.25%
+Epoch [3/80] Batch [100/268] Loss: 1.1594 Acc: 29.31%
+Epoch [3/80] Batch [150/268] Loss: 0.8961 Acc: 29.67%
+Epoch [3/80] Batch [200/268] Loss: 1.1671 Acc: 29.66%
+Epoch [3/80] Batch [250/268] Loss: 1.3420 Acc: 29.90%
+
+Epoch [3/80] (frozen)
+Train Loss: 1.1920 | Train Acc: 30.01%
+Val Loss: 1.7321 | Val Acc: 9.88%
+LR: 0.000050
+✓ Saved best model (Val Acc: 9.88%)
+Epoch [4/80] Batch [50/268] Loss: 0.8504 Acc: 32.50%
+Epoch [4/80] Batch [100/268] Loss: 1.5233 Acc: 32.06%
+Epoch [4/80] Batch [150/268] Loss: 1.8598 Acc: 32.25%
+Epoch [4/80] Batch [200/268] Loss: 1.1185 Acc: 32.00%
+Epoch [4/80] Batch [250/268] Loss: 1.2186 Acc: 32.00%
+
+Epoch [4/80] (frozen)
+Train Loss: 1.1858 | Train Acc: 32.39%
+Val Loss: 1.7597 | Val Acc: 9.17%
+LR: 0.000050
+No improvement for 1 epochs (best: 9.88%)
+Epoch [5/80] Batch [50/268] Loss: 1.1072 Acc: 33.38%
+Epoch [5/80] Batch [100/268] Loss: 1.1173 Acc: 32.88%
+Epoch [5/80] Batch [150/268] Loss: 1.2837 Acc: 33.00%
+Epoch [5/80] Batch [200/268] Loss: 1.1324 Acc: 32.75%
+Epoch [5/80] Batch [250/268] Loss: 1.0122 Acc: 32.40%
+
+Epoch [5/80] (frozen)
+Train Loss: 1.1677 | Train Acc: 32.28%
+Val Loss: 1.5598 | Val Acc: 15.17%
+LR: 0.000050
+✓ Saved best model (Val Acc: 15.17%)
+✓ Backbone unfrozen
+Epoch [6/80] Batch [50/268] Loss: 1.3673 Acc: 32.50%
+Epoch [6/80] Batch [100/268] Loss: 1.1423 Acc: 33.81%
+Epoch [6/80] Batch [150/268] Loss: 0.8366 Acc: 34.96%
+Epoch [6/80] Batch [200/268] Loss: 0.8152 Acc: 37.44%
+Epoch [6/80] Batch [250/268] Loss: 1.0263 Acc: 39.17%
+
+Epoch [6/80] 
+Train Loss: 1.0835 | Train Acc: 39.74%
+Val Loss: 1.7958 | Val Acc: 16.58%
+LR: 0.000005
+✓ Saved best model (Val Acc: 16.58%)
+Epoch [7/80] Batch [50/268] Loss: 0.9020 Acc: 48.00%
+Epoch [7/80] Batch [100/268] Loss: 1.0016 Acc: 50.88%
+Epoch [7/80] Batch [150/268] Loss: 0.8943 Acc: 52.00%
+Epoch [7/80] Batch [200/268] Loss: 1.1047 Acc: 52.59%
+Epoch [7/80] Batch [250/268] Loss: 1.0859 Acc: 53.05%
+
+Epoch [7/80] 
+Train Loss: 0.8659 | Train Acc: 53.44%
+Val Loss: 1.7139 | Val Acc: 29.78%
+LR: 0.000005
+✓ Saved best model (Val Acc: 29.78%)
+Epoch [8/80] Batch [50/268] Loss: 0.7283 Acc: 58.50%
+Epoch [8/80] Batch [100/268] Loss: 0.5947 Acc: 58.06%
+Epoch [8/80] Batch [150/268] Loss: 0.7328 Acc: 59.04%
+Epoch [8/80] Batch [200/268] Loss: 0.5099 Acc: 59.62%
+Epoch [8/80] Batch [250/268] Loss: 0.5546 Acc: 60.42%
+
+Epoch [8/80] 
+Train Loss: 0.7311 | Train Acc: 60.79%
+Val Loss: 1.6218 | Val Acc: 42.20%
+LR: 0.000005
+✓ Saved best model (Val Acc: 42.20%)
+Epoch [9/80] Batch [50/268] Loss: 0.6508 Acc: 67.88%
+Epoch [9/80] Batch [100/268] Loss: 0.6350 Acc: 67.75%
+Epoch [9/80] Batch [150/268] Loss: 0.4849 Acc: 68.58%
+Epoch [9/80] Batch [200/268] Loss: 0.5041 Acc: 68.66%
+Epoch [9/80] Batch [250/268] Loss: 0.7260 Acc: 68.62%
+
+Epoch [9/80] 
+Train Loss: 0.6174 | Train Acc: 68.77%
+Val Loss: 1.6486 | Val Acc: 44.18%
+LR: 0.000005
+✓ Saved best model (Val Acc: 44.18%)
+Epoch [10/80] Batch [50/268] Loss: 0.3077 Acc: 71.00%
+Epoch [10/80] Batch [100/268] Loss: 0.7143 Acc: 71.56%
+Epoch [10/80] Batch [150/268] Loss: 0.4471 Acc: 71.83%
+Epoch [10/80] Batch [200/268] Loss: 0.4995 Acc: 72.03%
+Epoch [10/80] Batch [250/268] Loss: 0.3584 Acc: 72.70%
+
+Epoch [10/80] 
+Train Loss: 0.5540 | Train Acc: 72.95%
+Val Loss: 1.5371 | Val Acc: 45.87%
+LR: 0.000005
+✓ Saved best model (Val Acc: 45.87%)
+Epoch [11/80] Batch [50/268] Loss: 0.5008 Acc: 76.25%
+Epoch [11/80] Batch [100/268] Loss: 0.4110 Acc: 76.50%
+Epoch [11/80] Batch [150/268] Loss: 0.3858 Acc: 76.12%
+Epoch [11/80] Batch [200/268] Loss: 0.4033 Acc: 77.00%
+Epoch [11/80] Batch [250/268] Loss: 0.4178 Acc: 77.47%
+
+Epoch [11/80] 
+Train Loss: 0.5010 | Train Acc: 77.43%
+Val Loss: 1.5213 | Val Acc: 48.27%
+LR: 0.000005
+✓ Saved best model (Val Acc: 48.27%)
+Epoch [12/80] Batch [50/268] Loss: 0.3367 Acc: 78.25%
+Epoch [12/80] Batch [100/268] Loss: 0.4258 Acc: 78.00%
+Epoch [12/80] Batch [150/268] Loss: 0.5536 Acc: 77.46%
+Epoch [12/80] Batch [200/268] Loss: 0.4381 Acc: 77.94%
+Epoch [12/80] Batch [250/268] Loss: 0.4463 Acc: 78.78%
+
+Epoch [12/80] 
+Train Loss: 0.4889 | Train Acc: 79.04%
+Val Loss: 1.6147 | Val Acc: 47.07%
+LR: 0.000005
+No improvement for 1 epochs (best: 48.27%)
+Epoch [13/80] Batch [50/268] Loss: 0.6042 Acc: 82.88%
+Epoch [13/80] Batch [100/268] Loss: 0.4712 Acc: 80.81%
+Epoch [13/80] Batch [150/268] Loss: 0.3101 Acc: 81.67%
+Epoch [13/80] Batch [200/268] Loss: 0.2874 Acc: 82.38%
+Epoch [13/80] Batch [250/268] Loss: 0.3495 Acc: 82.28%
+
+Epoch [13/80] 
+Train Loss: 0.4671 | Train Acc: 82.24%
+Val Loss: 1.7708 | Val Acc: 39.73%
+LR: 0.000005
+No improvement for 2 epochs (best: 48.27%)
+Epoch [14/80] Batch [50/268] Loss: 0.4893 Acc: 83.50%
+Epoch [14/80] Batch [100/268] Loss: 0.3079 Acc: 83.75%
+Epoch [14/80] Batch [150/268] Loss: 0.4014 Acc: 83.00%
+Epoch [14/80] Batch [200/268] Loss: 0.6341 Acc: 83.25%
+Epoch [14/80] Batch [250/268] Loss: 0.3639 Acc: 83.88%
+
+Epoch [14/80] 
+Train Loss: 0.4507 | Train Acc: 83.90%
+Val Loss: 1.6577 | Val Acc: 45.94%
+LR: 0.000005
+No improvement for 3 epochs (best: 48.27%)
+Epoch [15/80] Batch [50/268] Loss: 0.4097 Acc: 85.00%
+Epoch [15/80] Batch [100/268] Loss: 0.2852 Acc: 85.62%
+Epoch [15/80] Batch [150/268] Loss: 0.3108 Acc: 86.42%
+Epoch [15/80] Batch [200/268] Loss: 0.3571 Acc: 86.41%
+Epoch [15/80] Batch [250/268] Loss: 0.4798 Acc: 87.05%
+
+Epoch [15/80] 
+Train Loss: 0.4236 | Train Acc: 87.00%
+Val Loss: 1.7950 | Val Acc: 42.48%
+LR: 0.000005
+No improvement for 4 epochs (best: 48.27%)
+Epoch [16/80] Batch [50/268] Loss: 0.3306 Acc: 86.50%
+Epoch [16/80] Batch [100/268] Loss: 0.4723 Acc: 86.12%
+Epoch [16/80] Batch [150/268] Loss: 0.5426 Acc: 86.54%
+Epoch [16/80] Batch [200/268] Loss: 0.4074 Acc: 86.78%
+Epoch [16/80] Batch [250/268] Loss: 0.3399 Acc: 87.08%
+
+Epoch [16/80] 
+Train Loss: 0.4295 | Train Acc: 86.84%
+Val Loss: 1.6129 | Val Acc: 52.01%
+LR: 0.000005
+✓ Saved best model (Val Acc: 52.01%)
+Epoch [17/80] Batch [50/268] Loss: 0.3462 Acc: 87.50%
+Epoch [17/80] Batch [100/268] Loss: 0.3653 Acc: 88.81%
+Epoch [17/80] Batch [150/268] Loss: 0.4403 Acc: 89.04%
+Epoch [17/80] Batch [200/268] Loss: 0.4570 Acc: 89.41%
+Epoch [17/80] Batch [250/268] Loss: 0.4545 Acc: 89.35%
+
+Epoch [17/80] 
+Train Loss: 0.4005 | Train Acc: 89.31%
+Val Loss: 1.7569 | Val Acc: 49.61%
+LR: 0.000005
+No improvement for 1 epochs (best: 52.01%)
+Epoch [18/80] Batch [50/268] Loss: 0.6128 Acc: 91.00%
+Epoch [18/80] Batch [100/268] Loss: 0.5413 Acc: 90.62%
+Epoch [18/80] Batch [150/268] Loss: 0.2878 Acc: 90.29%
+Epoch [18/80] Batch [200/268] Loss: 0.4243 Acc: 90.19%
+Epoch [18/80] Batch [250/268] Loss: 0.3536 Acc: 90.25%
+
+Epoch [18/80] 
+Train Loss: 0.3892 | Train Acc: 90.48%
+Val Loss: 1.8009 | Val Acc: 47.00%
+LR: 0.000005
+No improvement for 2 epochs (best: 52.01%)
+Epoch [19/80] Batch [50/268] Loss: 0.3093 Acc: 90.75%
+Epoch [19/80] Batch [100/268] Loss: 0.2732 Acc: 91.12%
+Epoch [19/80] Batch [150/268] Loss: 0.5559 Acc: 91.29%
+Epoch [19/80] Batch [200/268] Loss: 0.3576 Acc: 91.31%
+Epoch [19/80] Batch [250/268] Loss: 0.3098 Acc: 91.72%
+
+Epoch [19/80] 
+Train Loss: 0.3860 | Train Acc: 91.62%
+Val Loss: 1.9590 | Val Acc: 45.02%
+LR: 0.000005
+No improvement for 3 epochs (best: 52.01%)
+Epoch [20/80] Batch [50/268] Loss: 0.3048 Acc: 91.50%
+Epoch [20/80] Batch [100/268] Loss: 0.3763 Acc: 91.62%
+Epoch [20/80] Batch [150/268] Loss: 0.2582 Acc: 92.50%
+Epoch [20/80] Batch [200/268] Loss: 0.2711 Acc: 92.47%
+Epoch [20/80] Batch [250/268] Loss: 0.2675 Acc: 92.70%
+
+Epoch [20/80] 
+Train Loss: 0.3767 | Train Acc: 92.81%
+Val Loss: 1.7429 | Val Acc: 52.08%
+LR: 0.000005
+✓ Saved best model (Val Acc: 52.08%)
+Epoch [21/80] Batch [50/268] Loss: 0.3640 Acc: 92.38%
+Epoch [21/80] Batch [100/268] Loss: 0.3033 Acc: 93.88%
+Epoch [21/80] Batch [150/268] Loss: 0.4208 Acc: 93.71%
+Epoch [21/80] Batch [200/268] Loss: 0.4264 Acc: 93.47%
+Epoch [21/80] Batch [250/268] Loss: 0.2889 Acc: 93.50%
+
+Epoch [21/80] 
+Train Loss: 0.3662 | Train Acc: 93.70%
+Val Loss: 1.7684 | Val Acc: 48.20%
+LR: 0.000004
+No improvement for 1 epochs (best: 52.08%)
+Epoch [22/80] Batch [50/268] Loss: 0.5339 Acc: 93.12%
+Epoch [22/80] Batch [100/268] Loss: 0.4068 Acc: 93.19%
+Epoch [22/80] Batch [150/268] Loss: 0.3281 Acc: 93.83%
+Epoch [22/80] Batch [200/268] Loss: 0.2776 Acc: 93.81%
+Epoch [22/80] Batch [250/268] Loss: 0.3573 Acc: 93.83%
+
+Epoch [22/80] 
+Train Loss: 0.3751 | Train Acc: 93.93%
+Val Loss: 1.8853 | Val Acc: 43.61%
+LR: 0.000004
+No improvement for 2 epochs (best: 52.08%)
+Epoch [23/80] Batch [50/268] Loss: 0.4171 Acc: 94.75%
+Epoch [23/80] Batch [100/268] Loss: 0.3297 Acc: 94.69%
+Epoch [23/80] Batch [150/268] Loss: 0.3910 Acc: 94.33%
+Epoch [23/80] Batch [200/268] Loss: 0.2971 Acc: 94.28%
+Epoch [23/80] Batch [250/268] Loss: 0.5078 Acc: 94.45%
+
+Epoch [23/80] 
+Train Loss: 0.3675 | Train Acc: 94.54%
+Val Loss: 1.7895 | Val Acc: 47.07%
+LR: 0.000004
+No improvement for 3 epochs (best: 52.08%)
+Epoch [24/80] Batch [50/268] Loss: 0.6755 Acc: 95.00%
+Epoch [24/80] Batch [100/268] Loss: 0.3875 Acc: 94.88%
+Epoch [24/80] Batch [150/268] Loss: 0.3638 Acc: 95.21%
+Epoch [24/80] Batch [200/268] Loss: 0.3115 Acc: 95.38%
+Epoch [24/80] Batch [250/268] Loss: 0.3982 Acc: 95.42%
+
+Epoch [24/80] 
+Train Loss: 0.3675 | Train Acc: 95.33%
+Val Loss: 1.9153 | Val Acc: 47.78%
+LR: 0.000004
+No improvement for 4 epochs (best: 52.08%)
+Epoch [25/80] Batch [50/268] Loss: 0.3297 Acc: 95.75%
+Epoch [25/80] Batch [100/268] Loss: 0.5594 Acc: 95.50%
+Epoch [25/80] Batch [150/268] Loss: 0.4461 Acc: 95.12%
+Epoch [25/80] Batch [200/268] Loss: 0.3291 Acc: 95.06%
+Epoch [25/80] Batch [250/268] Loss: 0.3568 Acc: 94.83%
+
+Epoch [25/80] 
+Train Loss: 0.3672 | Train Acc: 94.94%
+Val Loss: 1.9125 | Val Acc: 42.98%
+LR: 0.000004
+No improvement for 5 epochs (best: 52.08%)
+Epoch [26/80] Batch [50/268] Loss: 0.4702 Acc: 96.88%
+Epoch [26/80] Batch [100/268] Loss: 0.4420 Acc: 96.75%
+Epoch [26/80] Batch [150/268] Loss: 0.3520 Acc: 96.42%
+Epoch [26/80] Batch [200/268] Loss: 0.5263 Acc: 96.31%
+Epoch [26/80] Batch [250/268] Loss: 0.3036 Acc: 96.53%
+
+Epoch [26/80] 
+Train Loss: 0.3593 | Train Acc: 96.36%
+Val Loss: 2.0018 | Val Acc: 46.72%
+LR: 0.000004
+No improvement for 6 epochs (best: 52.08%)
+Epoch [27/80] Batch [50/268] Loss: 0.3104 Acc: 95.88%
+Epoch [27/80] Batch [100/268] Loss: 0.3960 Acc: 96.00%
+Epoch [27/80] Batch [150/268] Loss: 0.3121 Acc: 96.00%
+Epoch [27/80] Batch [200/268] Loss: 0.3951 Acc: 96.19%
+Epoch [27/80] Batch [250/268] Loss: 0.3200 Acc: 96.35%
+
+Epoch [27/80] 
+Train Loss: 0.3442 | Train Acc: 96.43%
+Val Loss: 1.9582 | Val Acc: 47.99%
+LR: 0.000004
+No improvement for 7 epochs (best: 52.08%)
+Epoch [28/80] Batch [50/268] Loss: 0.5136 Acc: 97.12%
+Epoch [28/80] Batch [100/268] Loss: 0.5373 Acc: 96.56%
+Epoch [28/80] Batch [150/268] Loss: 0.3636 Acc: 96.58%
+Epoch [28/80] Batch [200/268] Loss: 0.3115 Acc: 96.53%
+Epoch [28/80] Batch [250/268] Loss: 0.3571 Acc: 96.60%
+
+Epoch [28/80] 
+Train Loss: 0.3498 | Train Acc: 96.62%
+Val Loss: 2.0648 | Val Acc: 43.26%
+LR: 0.000004
+No improvement for 8 epochs (best: 52.08%)
+Epoch [29/80] Batch [50/268] Loss: 0.5439 Acc: 97.25%
+Epoch [29/80] Batch [100/268] Loss: 0.3240 Acc: 96.62%
+Epoch [29/80] Batch [150/268] Loss: 0.3545 Acc: 96.54%
+Epoch [29/80] Batch [200/268] Loss: 0.2741 Acc: 96.59%
+Epoch [29/80] Batch [250/268] Loss: 0.2404 Acc: 96.72%
+
+Epoch [29/80] 
+Train Loss: 0.3484 | Train Acc: 96.76%
+Val Loss: 1.9084 | Val Acc: 47.14%
+LR: 0.000004
+No improvement for 9 epochs (best: 52.08%)
+Epoch [30/80] Batch [50/268] Loss: 0.3009 Acc: 97.88%
+Epoch [30/80] Batch [100/268] Loss: 0.2942 Acc: 97.81%
+Epoch [30/80] Batch [150/268] Loss: 0.3539 Acc: 97.75%
+Epoch [30/80] Batch [200/268] Loss: 0.3930 Acc: 97.56%
+Epoch [30/80] Batch [250/268] Loss: 0.4034 Acc: 97.47%
+
+Epoch [30/80] 
+Train Loss: 0.3432 | Train Acc: 97.46%
+Val Loss: 2.2380 | Val Acc: 39.94%
+LR: 0.000004
+No improvement for 10 epochs (best: 52.08%)
+Epoch [31/80] Batch [50/268] Loss: 0.3251 Acc: 96.50%
+Epoch [31/80] Batch [100/268] Loss: 0.2593 Acc: 96.88%
+Epoch [31/80] Batch [150/268] Loss: 0.2862 Acc: 97.38%
+Epoch [31/80] Batch [200/268] Loss: 0.4658 Acc: 97.44%
+Epoch [31/80] Batch [250/268] Loss: 0.4791 Acc: 97.53%
+
+Epoch [31/80] 
+Train Loss: 0.3345 | Train Acc: 97.48%
+Val Loss: 1.8525 | Val Acc: 46.93%
+LR: 0.000004
+No improvement for 11 epochs (best: 52.08%)
+Epoch [32/80] Batch [50/268] Loss: 0.2846 Acc: 97.12%
+Epoch [32/80] Batch [100/268] Loss: 0.3838 Acc: 97.75%
+Epoch [32/80] Batch [150/268] Loss: 0.3501 Acc: 97.92%
+Epoch [32/80] Batch [200/268] Loss: 0.3073 Acc: 97.91%
+Epoch [32/80] Batch [250/268] Loss: 0.3907 Acc: 97.95%
+
+Epoch [32/80] 
+Train Loss: 0.3377 | Train Acc: 97.97%
+Val Loss: 2.0691 | Val Acc: 40.58%
+LR: 0.000004
+No improvement for 12 epochs (best: 52.08%)
+Epoch [33/80] Batch [50/268] Loss: 0.3411 Acc: 98.62%
+Epoch [33/80] Batch [100/268] Loss: 0.3437 Acc: 98.44%
+Epoch [33/80] Batch [150/268] Loss: 0.3128 Acc: 98.54%
+Epoch [33/80] Batch [200/268] Loss: 0.2936 Acc: 98.59%
+Epoch [33/80] Batch [250/268] Loss: 0.3217 Acc: 98.42%
+
+Epoch [33/80] 
+Train Loss: 0.3293 | Train Acc: 98.34%
+Val Loss: 1.9825 | Val Acc: 43.33%
+LR: 0.000003
+No improvement for 13 epochs (best: 52.08%)
+Epoch [34/80] Batch [50/268] Loss: 0.2584 Acc: 98.50%
+Epoch [34/80] Batch [100/268] Loss: 0.3051 Acc: 98.56%
+Epoch [34/80] Batch [150/268] Loss: 0.2741 Acc: 98.79%
+Epoch [34/80] Batch [200/268] Loss: 0.3105 Acc: 98.62%
+Epoch [34/80] Batch [250/268] Loss: 0.2477 Acc: 98.42%
+
+Epoch [34/80] 
+Train Loss: 0.3254 | Train Acc: 98.39%
+Val Loss: 1.9835 | Val Acc: 44.25%
+LR: 0.000003
+No improvement for 14 epochs (best: 52.08%)
+Epoch [35/80] Batch [50/268] Loss: 0.2593 Acc: 98.12%
+Epoch [35/80] Batch [100/268] Loss: 0.2302 Acc: 97.88%
+Epoch [35/80] Batch [150/268] Loss: 0.3229 Acc: 98.00%
+Epoch [35/80] Batch [200/268] Loss: 0.4740 Acc: 97.94%
+Epoch [35/80] Batch [250/268] Loss: 0.3183 Acc: 98.00%
+
+Epoch [35/80] 
+Train Loss: 0.3301 | Train Acc: 97.95%
+Val Loss: 1.8981 | Val Acc: 44.60%
+LR: 0.000003
+No improvement for 15 epochs (best: 52.08%)
+
+*** Early stopping triggered at epoch 35 ***
+
+======================================================================
+TRAINING COMPLETE! Best Val Acc: 52.08%
+======================================================================
+✓ Saved training history
+
+Running test evaluation...
+Loaded best model from epoch 20
+Best validation accuracy: 52.08%
+
+======================================================================
+TEST SET RESULTS - COUGHVID Architecture on ICBHI
+======================================================================
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Normal       0.59      0.50      0.54       660
+     Crackle       0.24      0.39      0.30       239
+      Wheeze       0.20      0.09      0.12       208
+        Both       0.15      0.27      0.20        89
+
+    accuracy                           0.39      1196
+   macro avg       0.29      0.31      0.29      1196
+weighted avg       0.42      0.39      0.39      1196
+
+
+Confusion Matrix:
+[[330 233  43  54]
+ [113  93  12  21]
+ [ 85  49  18  56]
+ [ 30  16  19  24]]
+
+Per-Class Accuracy:
+  Normal: 50.00% (330/660)
+  Crackle: 38.91% (93/239)
+  Wheeze: 8.65% (18/208)
+  Both: 26.97% (24/89)
+
+======================================================================
+OVERALL TEST ACCURACY: 38.88%
+======================================================================
+
+✓ Saved test results to /mnt/sda/aadit_rohan/icbhi_coughvid_arch_results.json
+Training finished successfully!

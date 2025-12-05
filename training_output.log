@@ -1,0 +1,582 @@
+✓ All imports successful!
+PyTorch version: 2.5.1
+CUDA available: True
+GPU: NVIDIA RTX A4500
+
+Configuration:
+  Device: cuda
+  Epochs: 50
+  Batch Size: 16
+
+✓ Dataset class defined
+
+Train samples: 12702
+Val samples: 2722
+Test samples: 2722
+✓ Dataloaders ready!
+
+Class weights: [0.39455783 2.9774964  7.712204  ]
+
+✓ Model created (86,391,555 parameters)
+
+======================================================================
+STARTING TRAINING
+======================================================================
+
+Epoch [1/50]
+  Batch [100/794] Loss: 1.6926 Acc: 45.62%
+  Batch [200/794] Loss: 1.2307 Acc: 44.03%
+  Batch [300/794] Loss: 1.0859 Acc: 49.60%
+  Batch [400/794] Loss: 1.2005 Acc: 46.72%
+  Batch [500/794] Loss: 1.7964 Acc: 47.34%
+  Batch [600/794] Loss: 1.0578 Acc: 45.59%
+  Batch [700/794] Loss: 1.2652 Acc: 45.32%
+  Train Loss: 1.1991 | Train Acc: 43.94%
+  Val Loss: 1.0787 | Val Acc: 84.50%
+  ✓ Saved best model (Val Acc: 84.50%)
+
+Epoch [2/50]
+  Batch [100/794] Loss: 1.1765 Acc: 62.94%
+  Batch [200/794] Loss: 1.1178 Acc: 51.34%
+  Batch [300/794] Loss: 1.2024 Acc: 50.60%
+  Batch [400/794] Loss: 1.0652 Acc: 48.98%
+  Batch [500/794] Loss: 1.1281 Acc: 52.27%
+  Batch [600/794] Loss: 1.1990 Acc: 55.16%
+  Batch [700/794] Loss: 1.0422 Acc: 56.93%
+  Train Loss: 1.1098 | Train Acc: 56.32%
+  Val Loss: 1.0786 | Val Acc: 84.50%
+
+Epoch [3/50]
+  Batch [100/794] Loss: 0.9717 Acc: 63.94%
+  Batch [200/794] Loss: 1.2650 Acc: 73.50%
+  Batch [300/794] Loss: 1.1718 Acc: 69.85%
+  Batch [400/794] Loss: 1.0286 Acc: 66.58%
+  Batch [500/794] Loss: 1.1852 Acc: 67.91%
+  Batch [600/794] Loss: 1.0989 Acc: 67.14%
+  Batch [700/794] Loss: 1.0166 Acc: 64.19%
+  Train Loss: 1.1025 | Train Acc: 62.63%
+  Val Loss: 1.0967 | Val Acc: 18.00%
+
+Epoch [4/50]
+  Batch [100/794] Loss: 1.1936 Acc: 50.75%
+  Batch [200/794] Loss: 0.9979 Acc: 52.31%
+  Batch [300/794] Loss: 1.2460 Acc: 58.50%
+  Batch [400/794] Loss: 0.9361 Acc: 60.22%
+  Batch [500/794] Loss: 1.1694 Acc: 60.96%
+  Batch [600/794] Loss: 1.1995 Acc: 61.84%
+  Batch [700/794] Loss: 0.9763 Acc: 62.79%
+  Train Loss: 1.1016 | Train Acc: 63.51%
+  Val Loss: 1.0851 | Val Acc: 83.73%
+
+Epoch [5/50]
+  Batch [100/794] Loss: 1.0408 Acc: 84.12%
+  Batch [200/794] Loss: 1.2007 Acc: 84.59%
+  Batch [300/794] Loss: 1.1165 Acc: 76.88%
+  Batch [400/794] Loss: 0.9082 Acc: 72.53%
+  Batch [500/794] Loss: 1.1822 Acc: 72.34%
+  Batch [600/794] Loss: 1.2450 Acc: 71.03%
+  Batch [700/794] Loss: 1.1541 Acc: 71.76%
+  Train Loss: 1.0910 | Train Acc: 71.78%
+  Val Loss: 1.0772 | Val Acc: 84.50%
+
+Epoch [6/50]
+  Batch [100/794] Loss: 0.9912 Acc: 84.81%
+  Batch [200/794] Loss: 0.9453 Acc: 85.22%
+  Batch [300/794] Loss: 1.1652 Acc: 84.67%
+  Batch [400/794] Loss: 1.1584 Acc: 81.94%
+  Batch [500/794] Loss: 1.0125 Acc: 75.15%
+  Batch [600/794] Loss: 1.2004 Acc: 73.08%
+  Batch [700/794] Loss: 1.0494 Acc: 73.55%
+  Train Loss: 1.0853 | Train Acc: 74.90%
+  Val Loss: 1.1091 | Val Acc: 84.50%
+
+Epoch [7/50]
+  Batch [100/794] Loss: 0.9780 Acc: 78.00%
+  Batch [200/794] Loss: 1.0369 Acc: 81.00%
+  Batch [300/794] Loss: 0.8869 Acc: 82.42%
+  Batch [400/794] Loss: 1.1342 Acc: 81.98%
+  Batch [500/794] Loss: 1.1150 Acc: 82.60%
+  Batch [600/794] Loss: 1.2578 Acc: 79.11%
+  Batch [700/794] Loss: 1.0075 Acc: 76.93%
+  Train Loss: 1.0905 | Train Acc: 77.82%
+  Val Loss: 1.0776 | Val Acc: 84.50%
+
+Epoch [8/50]
+  Batch [100/794] Loss: 0.9753 Acc: 86.06%
+  Batch [200/794] Loss: 1.1478 Acc: 80.31%
+  Batch [300/794] Loss: 1.2676 Acc: 81.65%
+  Batch [400/794] Loss: 0.8939 Acc: 76.27%
+  Batch [500/794] Loss: 1.2893 Acc: 71.99%
+  Batch [600/794] Loss: 1.0684 Acc: 70.58%
+  Batch [700/794] Loss: 1.1267 Acc: 70.89%
+  Train Loss: 1.0978 | Train Acc: 69.70%
+  Val Loss: 1.0791 | Val Acc: 84.50%
+
+Epoch [9/50]
+  Batch [100/794] Loss: 1.1431 Acc: 46.50%
+  Batch [200/794] Loss: 0.8234 Acc: 57.31%
+  Batch [300/794] Loss: 1.4277 Acc: 60.96%
+  Batch [400/794] Loss: 1.1759 Acc: 58.55%
+  Batch [500/794] Loss: 0.9633 Acc: 59.04%
+  Batch [600/794] Loss: 1.1328 Acc: 60.25%
+  Batch [700/794] Loss: 1.3190 Acc: 59.38%
+  Train Loss: 1.1097 | Train Acc: 58.27%
+  Val Loss: 1.0916 | Val Acc: 26.86%
+
+Epoch [10/50]
+  Batch [100/794] Loss: 0.9357 Acc: 81.50%
+  Batch [200/794] Loss: 1.1089 Acc: 62.41%
+  Batch [300/794] Loss: 1.2184 Acc: 61.33%
+  Batch [400/794] Loss: 1.1519 Acc: 64.78%
+  Batch [500/794] Loss: 0.8404 Acc: 64.80%
+  Batch [600/794] Loss: 1.2569 Acc: 65.27%
+  Batch [700/794] Loss: 1.1602 Acc: 61.31%
+  Train Loss: 1.0883 | Train Acc: 63.62%
+  Val Loss: 1.0776 | Val Acc: 84.50%
+
+Epoch [11/50]
+  Batch [100/794] Loss: 0.9299 Acc: 85.06%
+  Batch [200/794] Loss: 1.1811 Acc: 85.03%
+  Batch [300/794] Loss: 0.9666 Acc: 75.56%
+  Batch [400/794] Loss: 1.0166 Acc: 75.44%
+  Batch [500/794] Loss: 1.1784 Acc: 69.65%
+  Batch [600/794] Loss: 1.1158 Acc: 69.90%
+  Batch [700/794] Loss: 0.7957 Acc: 69.44%
+  Train Loss: 1.0971 | Train Acc: 67.33%
+  Val Loss: 1.0774 | Val Acc: 84.50%
+
+Epoch [12/50]
+  Batch [100/794] Loss: 1.2455 Acc: 65.75%
+  Batch [200/794] Loss: 1.0145 Acc: 70.78%
+  Batch [300/794] Loss: 1.3652 Acc: 73.44%
+  Batch [400/794] Loss: 1.1082 Acc: 74.47%
+  Batch [500/794] Loss: 1.1796 Acc: 76.59%
+  Batch [600/794] Loss: 1.1715 Acc: 74.31%
+  Batch [700/794] Loss: 1.1837 Acc: 71.03%
+  Train Loss: 1.0956 | Train Acc: 66.24%
+  Val Loss: 1.0831 | Val Acc: 11.17%
+
+Epoch [13/50]
+  Batch [100/794] Loss: 1.1837 Acc: 54.31%
+  Batch [200/794] Loss: 0.9915 Acc: 54.44%
+  Batch [300/794] Loss: 0.9745 Acc: 63.60%
+  Batch [400/794] Loss: 1.1731 Acc: 68.14%
+  Batch [500/794] Loss: 1.0092 Acc: 64.47%
+  Batch [600/794] Loss: 0.8719 Acc: 66.77%
+  Batch [700/794] Loss: 0.9827 Acc: 66.67%
+  Train Loss: 1.0874 | Train Acc: 68.82%
+  Val Loss: 1.0783 | Val Acc: 84.50%
+
+Epoch [14/50]
+  Batch [100/794] Loss: 1.0802 Acc: 84.75%
+  Batch [200/794] Loss: 0.9066 Acc: 84.72%
+  Batch [300/794] Loss: 0.9324 Acc: 75.75%
+  Batch [400/794] Loss: 1.1501 Acc: 75.97%
+  Batch [500/794] Loss: 1.2078 Acc: 76.41%
+  Batch [600/794] Loss: 1.0004 Acc: 73.98%
+  Batch [700/794] Loss: 1.1803 Acc: 73.41%
+  Train Loss: 1.0866 | Train Acc: 74.48%
+  Val Loss: 1.0853 | Val Acc: 84.50%
+
+Epoch [15/50]
+  Batch [100/794] Loss: 1.1010 Acc: 78.94%
+  Batch [200/794] Loss: 0.8835 Acc: 77.56%
+  Batch [300/794] Loss: 1.0644 Acc: 77.67%
+  Batch [400/794] Loss: 1.4790 Acc: 78.56%
+  Batch [500/794] Loss: 0.9732 Acc: 79.58%
+  Batch [600/794] Loss: 0.9745 Acc: 80.73%
+  Batch [700/794] Loss: 1.2303 Acc: 79.97%
+  Train Loss: 1.0944 | Train Acc: 77.75%
+  Val Loss: 1.0796 | Val Acc: 61.76%
+
+Epoch [16/50]
+  Batch [100/794] Loss: 0.9721 Acc: 65.44%
+  Batch [200/794] Loss: 1.2359 Acc: 64.06%
+  Batch [300/794] Loss: 1.1158 Acc: 64.73%
+  Batch [400/794] Loss: 0.9266 Acc: 66.53%
+  Batch [500/794] Loss: 1.0846 Acc: 66.34%
+  Batch [600/794] Loss: 0.7379 Acc: 68.59%
+  Batch [700/794] Loss: 0.8744 Acc: 70.88%
+  Train Loss: 1.0929 | Train Acc: 71.79%
+  Val Loss: 1.0844 | Val Acc: 69.29%
+
+Epoch [17/50]
+  Batch [100/794] Loss: 0.8450 Acc: 85.00%
+  Batch [200/794] Loss: 1.0752 Acc: 80.16%
+  Batch [300/794] Loss: 1.0360 Acc: 74.46%
+  Batch [400/794] Loss: 0.8849 Acc: 72.03%
+  Batch [500/794] Loss: 1.0024 Acc: 69.78%
+  Batch [600/794] Loss: 0.8948 Acc: 70.41%
+  Batch [700/794] Loss: 0.9732 Acc: 70.85%
+  Train Loss: 1.1024 | Train Acc: 71.60%
+  Val Loss: 1.0860 | Val Acc: 58.56%
+
+Epoch [18/50]
+  Batch [100/794] Loss: 1.0123 Acc: 59.00%
+  Batch [200/794] Loss: 1.0504 Acc: 62.69%
+  Batch [300/794] Loss: 1.0408 Acc: 63.08%
+  Batch [400/794] Loss: 0.9858 Acc: 61.61%
+  Batch [500/794] Loss: 0.8562 Acc: 59.06%
+  Batch [600/794] Loss: 1.0291 Acc: 57.54%
+  Batch [700/794] Loss: 1.7353 Acc: 55.76%
+  Train Loss: 1.1038 | Train Acc: 56.98%
+  Val Loss: 1.1020 | Val Acc: 55.25%
+
+Epoch [19/50]
+  Batch [100/794] Loss: 1.0260 Acc: 60.88%
+  Batch [200/794] Loss: 0.9645 Acc: 59.50%
+  Batch [300/794] Loss: 0.9845 Acc: 60.90%
+  Batch [400/794] Loss: 1.4365 Acc: 60.06%
+  Batch [500/794] Loss: 0.9969 Acc: 61.65%
+  Batch [600/794] Loss: 0.8669 Acc: 59.99%
+  Batch [700/794] Loss: 0.9512 Acc: 57.44%
+  Train Loss: 1.1054 | Train Acc: 59.83%
+  Val Loss: 1.0835 | Val Acc: 75.17%
+
+Epoch [20/50]
+  Batch [100/794] Loss: 0.8965 Acc: 75.69%
+  Batch [200/794] Loss: 0.8941 Acc: 72.38%
+  Batch [300/794] Loss: 1.0543 Acc: 71.96%
+  Batch [400/794] Loss: 0.9806 Acc: 67.02%
+  Batch [500/794] Loss: 0.9419 Acc: 65.78%
+  Batch [600/794] Loss: 0.8962 Acc: 67.44%
+  Batch [700/794] Loss: 1.1266 Acc: 64.05%
+  Train Loss: 1.0956 | Train Acc: 63.82%
+  Val Loss: 1.1599 | Val Acc: 64.03%
+
+Epoch [21/50]
+  Batch [100/794] Loss: 1.1341 Acc: 76.06%
+  Batch [200/794] Loss: 0.9150 Acc: 75.62%
+  Batch [300/794] Loss: 0.9499 Acc: 71.60%
+  Batch [400/794] Loss: 1.1822 Acc: 69.50%
+  Batch [500/794] Loss: 0.9193 Acc: 70.10%
+  Batch [600/794] Loss: 0.8629 Acc: 70.49%
+  Batch [700/794] Loss: 1.3367 Acc: 71.44%
+  Train Loss: 1.1026 | Train Acc: 70.04%
+  Val Loss: 1.1279 | Val Acc: 49.82%
+
+Epoch [22/50]
+  Batch [100/794] Loss: 0.9422 Acc: 62.56%
+  Batch [200/794] Loss: 0.7699 Acc: 67.59%
+  Batch [300/794] Loss: 2.0039 Acc: 68.21%
+  Batch [400/794] Loss: 0.9434 Acc: 59.33%
+  Batch [500/794] Loss: 0.9691 Acc: 59.75%
+  Batch [600/794] Loss: 1.4643 Acc: 56.42%
+  Batch [700/794] Loss: 0.9901 Acc: 58.91%
+  Train Loss: 1.1092 | Train Acc: 61.00%
+  Val Loss: 1.1666 | Val Acc: 74.69%
+
+Epoch [23/50]
+  Batch [100/794] Loss: 0.8876 Acc: 74.62%
+  Batch [200/794] Loss: 0.9549 Acc: 69.97%
+  Batch [300/794] Loss: 1.8740 Acc: 69.23%
+  Batch [400/794] Loss: 0.9533 Acc: 69.22%
+  Batch [500/794] Loss: 1.4323 Acc: 69.29%
+  Batch [600/794] Loss: 0.9734 Acc: 69.65%
+  Batch [700/794] Loss: 0.8780 Acc: 67.74%
+  Train Loss: 1.1098 | Train Acc: 67.66%
+  Val Loss: 1.1294 | Val Acc: 69.47%
+
+Epoch [24/50]
+  Batch [100/794] Loss: 0.9843 Acc: 76.25%
+  Batch [200/794] Loss: 0.9585 Acc: 72.06%
+  Batch [300/794] Loss: 1.1833 Acc: 72.06%
+  Batch [400/794] Loss: 1.3141 Acc: 70.56%
+  Batch [500/794] Loss: 0.7718 Acc: 70.94%
+  Batch [600/794] Loss: 1.3867 Acc: 70.89%
+  Batch [700/794] Loss: 1.1294 Acc: 68.71%
+  Train Loss: 1.1031 | Train Acc: 67.30%
+  Val Loss: 1.1511 | Val Acc: 70.76%
+
+Epoch [25/50]
+  Batch [100/794] Loss: 1.0593 Acc: 73.38%
+  Batch [200/794] Loss: 0.9285 Acc: 72.62%
+  Batch [300/794] Loss: 1.3088 Acc: 72.40%
+  Batch [400/794] Loss: 0.6883 Acc: 70.94%
+  Batch [500/794] Loss: 0.8453 Acc: 71.47%
+  Batch [600/794] Loss: 1.1586 Acc: 71.39%
+  Batch [700/794] Loss: 1.0270 Acc: 70.62%
+  Train Loss: 1.0894 | Train Acc: 70.56%
+  Val Loss: 1.1387 | Val Acc: 59.59%
+
+Epoch [26/50]
+  Batch [100/794] Loss: 0.9318 Acc: 64.56%
+  Batch [200/794] Loss: 1.6945 Acc: 58.88%
+  Batch [300/794] Loss: 1.8218 Acc: 65.79%
+  Batch [400/794] Loss: 1.6442 Acc: 69.23%
+  Batch [500/794] Loss: 1.0173 Acc: 69.58%
+  Batch [600/794] Loss: 0.8731 Acc: 69.95%
+  Batch [700/794] Loss: 1.2111 Acc: 70.20%
+  Train Loss: 1.0936 | Train Acc: 70.33%
+  Val Loss: 1.1253 | Val Acc: 71.68%
+
+Epoch [27/50]
+  Batch [100/794] Loss: 0.8220 Acc: 70.19%
+  Batch [200/794] Loss: 1.0223 Acc: 60.12%
+  Batch [300/794] Loss: 0.8705 Acc: 62.10%
+  Batch [400/794] Loss: 0.9548 Acc: 65.06%
+  Batch [500/794] Loss: 1.5349 Acc: 66.99%
+  Batch [600/794] Loss: 0.9958 Acc: 68.07%
+  Batch [700/794] Loss: 1.2864 Acc: 68.24%
+  Train Loss: 1.0953 | Train Acc: 68.08%
+  Val Loss: 1.1529 | Val Acc: 36.55%
+
+Epoch [28/50]
+  Batch [100/794] Loss: 0.8606 Acc: 53.75%
+  Batch [200/794] Loss: 0.8442 Acc: 57.41%
+  Batch [300/794] Loss: 1.4504 Acc: 64.08%
+  Batch [400/794] Loss: 0.8245 Acc: 67.45%
+  Batch [500/794] Loss: 1.5786 Acc: 68.89%
+  Batch [600/794] Loss: 0.8444 Acc: 69.43%
+  Batch [700/794] Loss: 1.0288 Acc: 70.46%
+  Train Loss: 1.0911 | Train Acc: 70.57%
+  Val Loss: 1.1332 | Val Acc: 76.19%
+
+Epoch [29/50]
+  Batch [100/794] Loss: 0.9122 Acc: 76.38%
+  Batch [200/794] Loss: 0.9107 Acc: 75.62%
+  Batch [300/794] Loss: 0.8394 Acc: 75.46%
+  Batch [400/794] Loss: 0.8478 Acc: 75.50%
+  Batch [500/794] Loss: 0.8607 Acc: 72.89%
+  Batch [600/794] Loss: 0.9382 Acc: 71.82%
+  Batch [700/794] Loss: 1.0145 Acc: 72.43%
+  Train Loss: 1.0820 | Train Acc: 72.86%
+  Val Loss: 1.1204 | Val Acc: 74.43%
+
+Epoch [30/50]
+  Batch [100/794] Loss: 1.5426 Acc: 72.44%
+  Batch [200/794] Loss: 1.2547 Acc: 71.81%
+  Batch [300/794] Loss: 0.9651 Acc: 70.62%
+  Batch [400/794] Loss: 1.3076 Acc: 69.05%
+  Batch [500/794] Loss: 0.8844 Acc: 65.38%
+  Batch [600/794] Loss: 1.2367 Acc: 67.02%
+  Batch [700/794] Loss: 0.9088 Acc: 68.09%
+  Train Loss: 1.0864 | Train Acc: 69.45%
+  Val Loss: 1.1510 | Val Acc: 75.09%
+
+Epoch [31/50]
+  Batch [100/794] Loss: 0.8034 Acc: 80.19%
+  Batch [200/794] Loss: 1.4468 Acc: 63.50%
+  Batch [300/794] Loss: 0.7776 Acc: 61.48%
+  Batch [400/794] Loss: 1.5763 Acc: 62.09%
+  Batch [500/794] Loss: 1.0672 Acc: 65.81%
+  Batch [600/794] Loss: 1.5286 Acc: 65.78%
+  Batch [700/794] Loss: 0.9204 Acc: 62.91%
+  Train Loss: 1.0845 | Train Acc: 64.01%
+  Val Loss: 1.1147 | Val Acc: 77.44%
+
+Epoch [32/50]
+  Batch [100/794] Loss: 0.8391 Acc: 81.12%
+  Batch [200/794] Loss: 0.8589 Acc: 80.75%
+  Batch [300/794] Loss: 0.7685 Acc: 76.56%
+  Batch [400/794] Loss: 1.8115 Acc: 74.44%
+  Batch [500/794] Loss: 1.6288 Acc: 74.91%
+  Batch [600/794] Loss: 0.9580 Acc: 74.62%
+  Batch [700/794] Loss: 0.8986 Acc: 74.38%
+  Train Loss: 1.0639 | Train Acc: 73.26%
+  Val Loss: 1.1203 | Val Acc: 72.08%
+
+Epoch [33/50]
+  Batch [100/794] Loss: 1.1995 Acc: 69.44%
+  Batch [200/794] Loss: 0.7457 Acc: 54.25%
+  Batch [300/794] Loss: 0.8137 Acc: 60.40%
+  Batch [400/794] Loss: 1.2697 Acc: 65.03%
+  Batch [500/794] Loss: 0.8046 Acc: 68.10%
+  Batch [600/794] Loss: 0.9453 Acc: 67.40%
+  Batch [700/794] Loss: 0.8781 Acc: 68.76%
+  Train Loss: 1.0736 | Train Acc: 66.44%
+  Val Loss: 1.1390 | Val Acc: 22.92%
+
+Epoch [34/50]
+  Batch [100/794] Loss: 0.8908 Acc: 60.94%
+  Batch [200/794] Loss: 1.6041 Acc: 60.59%
+  Batch [300/794] Loss: 0.8562 Acc: 65.67%
+  Batch [400/794] Loss: 1.0170 Acc: 63.53%
+  Batch [500/794] Loss: 1.7832 Acc: 58.09%
+  Batch [600/794] Loss: 1.2357 Acc: 59.94%
+  Batch [700/794] Loss: 1.1030 Acc: 62.44%
+  Train Loss: 1.0626 | Train Acc: 64.34%
+  Val Loss: 1.1405 | Val Acc: 79.76%
+
+Epoch [35/50]
+  Batch [100/794] Loss: 0.8583 Acc: 80.38%
+  Batch [200/794] Loss: 1.6181 Acc: 81.50%
+  Batch [300/794] Loss: 0.9948 Acc: 77.88%
+  Batch [400/794] Loss: 1.0352 Acc: 71.69%
+  Batch [500/794] Loss: 1.0910 Acc: 70.80%
+  Batch [600/794] Loss: 1.7052 Acc: 62.65%
+  Batch [700/794] Loss: 1.1409 Acc: 63.91%
+  Train Loss: 1.0649 | Train Acc: 64.64%
+  Val Loss: 1.1224 | Val Acc: 52.39%
+
+Epoch [36/50]
+  Batch [100/794] Loss: 0.9399 Acc: 74.62%
+  Batch [200/794] Loss: 0.8339 Acc: 73.56%
+  Batch [300/794] Loss: 0.8916 Acc: 71.50%
+  Batch [400/794] Loss: 1.3239 Acc: 71.42%
+  Batch [500/794] Loss: 0.8566 Acc: 72.41%
+  Batch [600/794] Loss: 0.9817 Acc: 73.20%
+  Batch [700/794] Loss: 1.4704 Acc: 73.97%
+  Train Loss: 1.0663 | Train Acc: 73.96%
+  Val Loss: 1.1305 | Val Acc: 71.75%
+
+Epoch [37/50]
+  Batch [100/794] Loss: 0.8392 Acc: 49.94%
+  Batch [200/794] Loss: 0.8422 Acc: 52.59%
+  Batch [300/794] Loss: 0.8084 Acc: 48.88%
+  Batch [400/794] Loss: 1.4795 Acc: 55.48%
+  Batch [500/794] Loss: 1.0398 Acc: 59.17%
+  Batch [600/794] Loss: 0.8249 Acc: 60.90%
+  Batch [700/794] Loss: 0.8593 Acc: 61.19%
+  Train Loss: 1.0555 | Train Acc: 62.49%
+  Val Loss: 1.1444 | Val Acc: 75.64%
+
+Epoch [38/50]
+  Batch [100/794] Loss: 1.3061 Acc: 78.00%
+  Batch [200/794] Loss: 0.8309 Acc: 77.44%
+  Batch [300/794] Loss: 0.6215 Acc: 72.33%
+  Batch [400/794] Loss: 0.8198 Acc: 72.70%
+  Batch [500/794] Loss: 0.8747 Acc: 73.06%
+  Batch [600/794] Loss: 0.8079 Acc: 70.61%
+  Batch [700/794] Loss: 1.0463 Acc: 66.22%
+  Train Loss: 1.0405 | Train Acc: 63.82%
+  Val Loss: 1.1531 | Val Acc: 59.55%
+
+Epoch [39/50]
+  Batch [100/794] Loss: 0.8956 Acc: 67.81%
+  Batch [200/794] Loss: 0.8263 Acc: 70.84%
+  Batch [300/794] Loss: 1.3106 Acc: 71.88%
+  Batch [400/794] Loss: 1.1682 Acc: 67.81%
+  Batch [500/794] Loss: 1.3136 Acc: 63.46%
+  Batch [600/794] Loss: 0.8650 Acc: 58.84%
+  Batch [700/794] Loss: 0.8061 Acc: 59.15%
+  Train Loss: 1.0421 | Train Acc: 59.58%
+  Val Loss: 1.1604 | Val Acc: 58.85%
+
+Epoch [40/50]
+  Batch [100/794] Loss: 0.7897 Acc: 39.38%
+  Batch [200/794] Loss: 1.4580 Acc: 41.62%
+  Batch [300/794] Loss: 1.0002 Acc: 50.54%
+  Batch [400/794] Loss: 1.1459 Acc: 50.44%
+  Batch [500/794] Loss: 1.2613 Acc: 56.04%
+  Batch [600/794] Loss: 0.9506 Acc: 58.47%
+  Batch [700/794] Loss: 1.2107 Acc: 60.51%
+  Train Loss: 1.0403 | Train Acc: 62.50%
+  Val Loss: 1.1482 | Val Acc: 77.48%
+
+Epoch [41/50]
+  Batch [100/794] Loss: 1.4154 Acc: 69.50%
+  Batch [200/794] Loss: 1.6903 Acc: 62.22%
+  Batch [300/794] Loss: 0.7880 Acc: 61.46%
+  Batch [400/794] Loss: 1.8521 Acc: 63.14%
+  Batch [500/794] Loss: 1.2005 Acc: 64.22%
+  Batch [600/794] Loss: 0.8179 Acc: 65.61%
+  Batch [700/794] Loss: 1.3617 Acc: 65.08%
+  Train Loss: 1.0356 | Train Acc: 65.56%
+  Val Loss: 1.1742 | Val Acc: 66.39%
+
+Epoch [42/50]
+  Batch [100/794] Loss: 0.7889 Acc: 67.94%
+  Batch [200/794] Loss: 0.7566 Acc: 65.25%
+  Batch [300/794] Loss: 0.8581 Acc: 63.58%
+  Batch [400/794] Loss: 0.8239 Acc: 62.23%
+  Batch [500/794] Loss: 0.7502 Acc: 63.54%
+  Batch [600/794] Loss: 0.7592 Acc: 63.01%
+  Batch [700/794] Loss: 1.5481 Acc: 64.44%
+  Train Loss: 1.0263 | Train Acc: 63.70%
+  Val Loss: 1.1816 | Val Acc: 53.05%
+
+Epoch [43/50]
+  Batch [100/794] Loss: 1.4868 Acc: 59.94%
+  Batch [200/794] Loss: 0.8378 Acc: 64.66%
+  Batch [300/794] Loss: 0.7221 Acc: 66.90%
+  Batch [400/794] Loss: 1.1507 Acc: 66.36%
+  Batch [500/794] Loss: 0.8426 Acc: 63.84%
+  Batch [600/794] Loss: 0.8562 Acc: 63.02%
+  Batch [700/794] Loss: 0.7751 Acc: 61.24%
+  Train Loss: 1.0239 | Train Acc: 59.79%
+  Val Loss: 1.1856 | Val Acc: 56.36%
+
+Epoch [44/50]
+  Batch [100/794] Loss: 1.2543 Acc: 56.38%
+  Batch [200/794] Loss: 0.8170 Acc: 59.66%
+  Batch [300/794] Loss: 1.0163 Acc: 59.23%
+  Batch [400/794] Loss: 1.8282 Acc: 59.64%
+  Batch [500/794] Loss: 0.7457 Acc: 58.84%
+  Batch [600/794] Loss: 0.5910 Acc: 58.74%
+  Batch [700/794] Loss: 1.6172 Acc: 59.20%
+  Train Loss: 1.0223 | Train Acc: 60.09%
+  Val Loss: 1.1801 | Val Acc: 62.45%
+
+Epoch [45/50]
+  Batch [100/794] Loss: 0.6305 Acc: 64.19%
+  Batch [200/794] Loss: 0.9030 Acc: 66.38%
+  Batch [300/794] Loss: 1.2643 Acc: 67.62%
+  Batch [400/794] Loss: 0.8983 Acc: 68.41%
+  Batch [500/794] Loss: 0.8166 Acc: 68.40%
+  Batch [600/794] Loss: 0.8207 Acc: 66.89%
+  Batch [700/794] Loss: 1.8681 Acc: 66.72%
+  Train Loss: 1.0098 | Train Acc: 66.10%
+  Val Loss: 1.1870 | Val Acc: 52.02%
+
+Epoch [46/50]
+  Batch [100/794] Loss: 0.9441 Acc: 55.06%
+  Batch [200/794] Loss: 0.7702 Acc: 59.31%
+  Batch [300/794] Loss: 1.0356 Acc: 59.88%
+  Batch [400/794] Loss: 1.2728 Acc: 58.94%
+  Batch [500/794] Loss: 0.6553 Acc: 57.90%
+  Batch [600/794] Loss: 0.9063 Acc: 57.27%
+  Batch [700/794] Loss: 1.5444 Acc: 57.03%
+  Train Loss: 1.0148 | Train Acc: 57.47%
+  Val Loss: 1.1897 | Val Acc: 58.16%
+
+Epoch [47/50]
+  Batch [100/794] Loss: 0.8369 Acc: 62.62%
+  Batch [200/794] Loss: 0.8439 Acc: 62.59%
+  Batch [300/794] Loss: 0.8931 Acc: 62.17%
+  Batch [400/794] Loss: 1.5830 Acc: 61.36%
+  Batch [500/794] Loss: 0.8519 Acc: 61.06%
+  Batch [600/794] Loss: 0.7737 Acc: 60.46%
+  Batch [700/794] Loss: 0.8444 Acc: 60.60%
+  Train Loss: 1.0142 | Train Acc: 60.72%
+  Val Loss: 1.1926 | Val Acc: 57.42%
+
+Epoch [48/50]
+  Batch [100/794] Loss: 1.0201 Acc: 58.94%
+  Batch [200/794] Loss: 0.5352 Acc: 60.81%
+  Batch [300/794] Loss: 1.3368 Acc: 61.06%
+  Batch [400/794] Loss: 0.6944 Acc: 61.28%
+  Batch [500/794] Loss: 1.5001 Acc: 61.67%
+  Batch [600/794] Loss: 1.3072 Acc: 61.23%
+  Batch [700/794] Loss: 0.8493 Acc: 61.35%
+  Train Loss: 1.0166 | Train Acc: 61.27%
+  Val Loss: 1.1891 | Val Acc: 57.20%
+
+Epoch [49/50]
+  Batch [100/794] Loss: 0.7595 Acc: 62.69%
+  Batch [200/794] Loss: 0.8137 Acc: 60.94%
+  Batch [300/794] Loss: 1.4287 Acc: 60.96%
+  Batch [400/794] Loss: 0.8307 Acc: 60.56%
+  Batch [500/794] Loss: 0.7848 Acc: 60.40%
+  Batch [600/794] Loss: 0.8082 Acc: 60.62%
+  Batch [700/794] Loss: 0.7831 Acc: 60.63%
+  Train Loss: 1.0139 | Train Acc: 60.83%
+  Val Loss: 1.1875 | Val Acc: 57.90%
+
+Epoch [50/50]
+  Batch [100/794] Loss: 1.1901 Acc: 63.38%
+  Batch [200/794] Loss: 0.8876 Acc: 62.53%
+  Batch [300/794] Loss: 1.3260 Acc: 62.42%
+  Batch [400/794] Loss: 1.5070 Acc: 62.56%
+  Batch [500/794] Loss: 1.3768 Acc: 62.11%
+  Batch [600/794] Loss: 0.8287 Acc: 62.19%
+  Batch [700/794] Loss: 0.7271 Acc: 61.97%
+  Train Loss: 1.0071 | Train Acc: 62.02%
+  Val Loss: 1.1883 | Val Acc: 57.60%
+
+======================================================================
+TRAINING COMPLETE! Best Val Acc: 84.50%
+======================================================================
+
+✓ Saved training history
+Training finished successfully!
